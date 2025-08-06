@@ -1,0 +1,182 @@
+*{
+    box-sizing: border-box;
+    margin : 0;
+    font-family: Helvetica, 'Times New Roman', Times, Georgia; 
+}
+
+:root{
+    --input-height: 30px;
+    --input-width: 530px;
+}
+
+body{ 
+    width: 1060px;
+    margin:auto;
+}
+
+header {
+    margin: 50px;
+}
+
+main {
+    margin:50px;
+}
+
+.star{
+    color:red;
+}
+
+select{
+    background-color: white;
+    width: var(--input-width);
+    height: var(--input-height);
+    border: solid 1px gray;
+}
+
+.embed-select > *{
+    display: block;
+}
+ 
+
+.colloque{
+    /*margin-bottom: -50px;*/
+    background-color: transparent;
+    position: relative;
+    z-index: 1; 
+}
+
+.liseret{
+    /*margin-bottom: -100px;*/
+    background-color: transparent;
+    position: relative;
+    z-index: 2; 
+}
+
+.intro{
+    color: orangered;
+    margin: 10px 0;
+}
+
+.mail-intro{
+    color: orangered;
+    font-weight: 600;
+    padding-top: 20px;
+}
+
+.embed-input{ 
+    padding: 10px 0;  
+}
+
+.embed-input :first-child{
+    padding-bottom: 10px;
+    font-weight: 600;
+}
+
+input[type="text"], input[type="email"]{
+    width: var(--input-width);
+    height: var(--input-height);
+}
+
+.exemple{
+    font-style: italic;
+    font-size: 13.5px;
+    width: 50%;
+}
+
+h1{
+    height: 100px;
+    margin-top: 10px;
+    background-image: url('images/Diapositive4.JPG');
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 20px;
+    padding-left: 150px;
+    overflow: hidden;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+    position: relative;
+    z-index: 10; /* Couche supérieure */
+}
+
+nav{
+    display: flex;
+}
+
+button{
+    height: var(--input-height);
+    width: 100px;
+    color:white;
+    background-color: orangered;
+    cursor: pointer;
+    margin-right: 40px;
+}
+
+.admin{
+    font-size: 13.5px;
+    font-weight: 100;
+    display: block;
+    height: var(--input-height);
+    width: 140px;
+    color:white;
+    background-color: orangered;
+    cursor: pointer;
+    text-decoration: none;
+    border: solid gray 2px;
+    text-align: center;
+    padding-top: 5px;
+}
+
+.back{
+    margin-top: 20px;
+    font-size: 13.5px;
+    font-weight: 100;
+    display: block;
+    height: var(--input-height);
+    width: 150px;
+    color:white;
+    background-color: orangered;
+    cursor: pointer;
+    text-decoration: none;
+    border: solid gray 2px;
+    text-align: center;
+    padding-top: 5px;
+    margin-left: 50px;
+    margin-bottom: 20px;
+}
+
+
+button:hover, .admin:hover{ 
+    background-color: orange;
+}
+
+h2{
+    position: relative;
+    z-index: 14;
+    margin-top: -60px;
+}
+
+@media screen and (max-width: 1035px) { 
+    body{
+        width: 100%;
+    }
+
+    h1{ 
+        font-size:x-large;
+    }
+}
+
+@media screen and (max-width: 816px) { 
+    .exemple{
+        width: 100%;
+    }
+
+    h1{
+        padding-left: 30px;
+    }
+}
+
+@media screen and (max-width: 640px) { 
+    select, input[type="text"], input[type="email"]{
+        width: 100%;
+    }
+}

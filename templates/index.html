@@ -1,0 +1,152 @@
+{% load static %}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'index.css' %}">
+    <title>Document</title>
+</head>
+<body>
+    <header> 
+        <img src="{% static 'images/Diapositive2.JPG' %}" width="100%" height="auto" alt="colloque" class="colloque">
+        <img src="{% static 'images/Diapositive3.JPG' %}" width="100%" height="auto" alt="liseret" class="liseret">
+        <h1>Inscription Colloque 2025 </h1>
+        <p class="intro">Le Colloque « La recherche comme levier pour mieux enseigner : Innovations et résultats en éducation aux sciences »
+             se tiendra les vendredi 14 novembre et 15 novembre 2025 sur le site de l’Université Paris-Saclay (en collaboration avec l'Université du Québec à Montréal).</p>
+        <p class="intro">La participation est gratuite, dans la limite des places disponibles.</p>
+        <p class="mail-intro">Contact : <span>moyon.marine@uqam.ca</span></p> 
+    </header>
+    <main> 
+        <form action="{% url 'register'%}" method="post">
+            {% csrf_token %}
+            <div class="names">
+                <div class="embed-input">
+                    <p>Nom <span class="star">*</span></p>
+                    <input type="text" name="name" required>
+                </div>
+                <div class="embed-input">
+                    <p>Prénom <span class="star">*</span></p>
+                    <input type="text" name="surname" required>
+                </div>
+            </div>
+            <div class="embed-input embed-select">
+                <label for="gender-select">Genre <span class="star">*</span></label>
+                <select name="gender" id="gender-select" required>
+                    <option value="" disabled selected>--Choisissez une option--</option>
+                    <option value="Femme">Femme</option>
+                    <option value="Homme">Homme</option>
+                    <option value="Non binaire">Non binaire</option>
+                    <option value="Autre">Autre</option> 
+                    <option value="Ne souhaite pas se prononcer">Ne souhaite pas se prononcer</option> 
+                </select>
+            </div>
+            <div class="embed-input">
+                <p>Si vous avez répondu autre, vous pouvez préciser ici</p>
+                <input type="text" name="other-gender">
+            </div>
+            <div class="embed-input">
+                <p>Courriel <span class="star">*</span></p>
+                <input type="email" name="mail">
+            </div>
+            <div class="embed-input embed-select">
+                <label for="job-select">Vous êtes <span class="star">*</span></label>
+                <select name="job" id="job-select" required>
+                    <option value="" disabled selected>--Choisissez une option--</option>
+                    <option value="Enseignant·e chercheur·euse (MCU, PU ou CR)">Enseignant·e chercheur·euse (MCU, PU ou CR)</option>
+                    <option value="Enseignant·e au collège/lycée/secondaire">Enseignant·e au collège/lycée/secondaire</option>
+                    <option value="PRAG">PRAG</option>
+                    <option value="Conseiller·ère pédagogique">Conseiller·ère pédagogique</option> 
+                    <option value="Ingénieur·e pédagogique">Ingénieur·e pédagogique</option> 
+                    <option value="Inspecteur·rice académique">Inspecteur·rice académique</option> 
+                    <option value="VP formation">VP formation</option> 
+                    <option value="Chargé·e de mission en pédagogie">Chargé·e de mission en pédagogie</option>
+                    <option value="Doctorant·e dans le champ de l’éducation (e.g. Sciences de l’éducation, Didactique, Psychoéducation, Neuroéducation)">Doctorant·e dans le champ de l’éducation (e.g. Sciences de l’éducation, Didactique, Psychoéducation, Neuroéducation)</option> 
+                    <option value="Etudiant·e au Master MEEF">Etudiant·e au Master MEEF</option> 
+                    <option value="Autre">Autre</option> 
+                </select>
+            </div>
+            <div class="embed-input">
+                <p>Si vous avez répondu autre, vous pouvez préciser ici</p>
+                <input type="text" name="other-job">
+            </div>
+            <div class="embed-input">
+                <p>Etablissement ou Lieu d’étude si vous êtes étudiant·es/doctorant·e <span class="star">*</span></p>
+                <p class="exemple">
+                    Par exemple : 
+                    <p class="exemple"> France, Orsay, Université Paris-Saclay, UFR Pharmacie</p> 
+                    <p class="exemple"> Québec, Montréal, CSS Pointe de l’Ile, Ecole Saint-Exupéry </p> 
+                </p>
+                <input type="text" name="institution" required>
+            </div>
+            <div class="embed-input">
+                <p name="" id="">Niveau d’enseignement <span class="star">*</span> </p> 
+                <p class="exemple"> Par exemple : 
+                    <p class="exemple"> de la 6ème à la 3ème ; secondaire 4 ; n’enseigne pas</p>
+                </p>
+                <input type="text" name="teaching-level" required>
+            </div>
+            <div class="embed-input">
+                <p>Discipline enseignée (e.g. chimie, mathématiques, génie civil) <span class="star">*</span></p>
+                <input type="text" name="teaching-subject" required>
+            </div>
+            <div class="embed-input"> 
+                <legend> Je serai présent <span class="star">*</span></legend>
+                   
+                <div>
+                    <input type="checkbox" id="date-1" name="attendance" value="Vendredi 14 novembre matin" />
+                    <label for="date-1">Vendredi 14 novembre matin</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="date-2" name="attendance" value="Vendredi 14 novembre après-midi" />
+                    <label for="date-2">Vendredi 14 novembre après-midi</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="date-3" name="attendance"  value="Samedi 15 novembre matin"/>
+                    <label for="date-3">Samedi 15 novembre matin</label>
+                </div>
+                <div>
+                    <input type="checkbox" id="date-4" name="attendance" value="Samedi 15 novembre après-midi" />
+                    <label for="date-4">Samedi 15 novembre après-midi</label>
+                </div> 
+            </div>
+            <div class="embed-input embed-select">
+                <label for="role-select">Je souhaite assister à l'événement <span class="star">*</span></label>
+                <select name="role" id="role-select" required>
+                    <option value="" disabled selected>--Choisissez une option--</option>
+                    <option value="en tant qu’auditeur·rice uniquement">en tant qu’auditeur·rice uniquement</option>
+                    <option value="Soumettre une proposition de communication">Soumettre une proposition de communication</option>
+                </select>
+            </div>
+            <div class="embed-input">
+                <legend> Merci de me réserver un repas pour la pause méridienne du </legend>
+
+                <div>
+                    <input type="checkbox" id="date-5" name="lunches" value="Vendredi 14 novembre"/>
+                    <label for="date-5">Vendredi 14 novembre</label>
+                </div>
+
+                <div>
+                    <input type="checkbox" id="date-6" name="lunches" value="Samedi 15 novembre"/>
+                    <label for="date-6">Samedi 15 novembre</label>
+                </div>
+            </div>
+            <div class="embed-input">
+                <p>Avez-vous des restrictions alimentaires et/ou allergies ?</p>
+                <input type="text" name="allergy">
+            </div>
+            <div class="embed-input">
+                <p>PSH / PMR -  Avez-vous des besoins spécifiques liés à l’accessibilité (mobilité, audition, vision, etc.) ?
+    Si oui, merci de bien vouloir nous les préciser afin que nous puissions adapter au mieux votre accueil.</p>
+                <input type="text" name="accessibility">
+            </div>
+            <nav>
+                <button class="inscription-btn">S'inscrire</button>
+                <a href="admin/" class="admin">Je suis admin</a>
+            </nav>
+        </form>
+    </main>
+</body>
+</html>
