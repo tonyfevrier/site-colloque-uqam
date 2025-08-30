@@ -19,8 +19,9 @@ from django.urls import path
 from inscription import views
 
 urlpatterns = [
-    path('admin/', admin.site.urls),
+    path('admin/', admin.site.urls, name='admin'),
     path('', views.index, name="index"),
     path('register/', views.register, name="register"),
     path('success/', views.registered, name="registered"),
+    path('program/', views.program, name="program"),
 ]

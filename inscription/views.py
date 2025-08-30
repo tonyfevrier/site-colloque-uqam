@@ -38,5 +38,6 @@ def register(request):
 def registered(request):
     return render(request, "success.html")
     
-
+def program(request):
+    return render(request, "programme.html")
 

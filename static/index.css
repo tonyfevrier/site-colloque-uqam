@@ -20,6 +20,12 @@ header {
 
 main {
     margin:50px;
+    display: flex;
+}
+
+.img-side{
+    width: 300px;
+    height: 700px;
 }
 
 .star{
@@ -77,6 +83,10 @@ input[type="text"], input[type="email"]{
     height: var(--input-height);
 }
 
+.program {
+    width: var(--input-width);
+}
+
 .exemple{
     font-style: italic;
     font-size: 13.5px;
@@ -100,9 +110,27 @@ h1{
 
 nav{
     display: flex;
+    align-items: center;
+    width: 100%;
+    background-color: orangered;
+    height: 40px;
+    outline: none;
+    margin: 10px 0;
 }
 
-button{
+.nav-link{
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding:10px;
+}
+
+.nav-link:hover{
+    background-color: orange;
+}
+
+.inscription-btn{
     height: var(--input-height);
     width: 100px;
     color:white;
@@ -126,26 +154,8 @@ button{
     padding-top: 5px;
 }
 
-.back{
-    margin-top: 20px;
-    font-size: 13.5px;
-    font-weight: 100;
-    display: block;
-    height: var(--input-height);
-    width: 150px;
-    color:white;
-    background-color: orangered;
-    cursor: pointer;
-    text-decoration: none;
-    border: solid gray 2px;
-    text-align: center;
-    padding-top: 5px;
-    margin-left: 50px;
-    margin-bottom: 20px;
-}
 
-
-button:hover, .admin:hover{ 
+.inscription-btn:hover, .admin:hover{ 
     background-color: orange;
 }
 

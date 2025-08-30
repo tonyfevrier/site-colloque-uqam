@@ -1,24 +1,18 @@
+{% extends 'layout.html' %}
+
 {% load static %}
 
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="{% static 'index.css' %}">
-    <title>Document</title>
-</head>
-<body>
-    <header> 
-        <img src="{% static 'images/Diapositive2.JPG' %}" width="100%" height="auto" alt="colloque" class="colloque">
-        <img src="{% static 'images/Diapositive3.JPG' %}" width="100%" height="auto" alt="liseret" class="liseret">
-        <h1>Inscription Colloque 2025 </h1>
-        <p class="intro">Le Colloque « La recherche comme levier pour mieux enseigner : Innovations et résultats en éducation aux sciences »
-             se tiendra les vendredi 14 novembre et 15 novembre 2025 sur le site de l’Université Paris-Saclay (en collaboration avec l'Université du Québec à Montréal).</p>
-        <p class="intro">La participation est gratuite, dans la limite des places disponibles.</p>
-        <p class="mail-intro">Contact : <span>moyon.marine@uqam.ca</span></p> 
-    </header>
-    <main> 
+
+{% block header %}
+    <img src="{% static 'images/Diapositive3.JPG' %}" width="100%" height="auto" alt="liseret" class="liseret">
+    <h1>Inscription Colloque 2025 </h1>
+    <p class="intro">Le Colloque « La recherche comme levier pour mieux enseigner : Innovations et résultats en éducation aux sciences »
+        se tiendra les vendredi 14 novembre et 15 novembre 2025 sur le site de l’Université Paris-Saclay (en collaboration avec l'Université du Québec à Montréal).</p>
+    <p class="intro">La participation est gratuite, dans la limite des places disponibles.</p>
+    <p class="mail-intro">Contact : <span>moyon.marine@uqam.ca</span></p> 
+{% endblock%}
+   
+{% block main %}
         <form action="{% url 'register'%}" method="post">
             {% csrf_token %}
             <div class="names">
@@ -95,21 +89,12 @@
                 <legend> Je serai présent <span class="star">*</span></legend>
                    
                 <div>
-                    <input type="checkbox" id="date-1" name="attendance" value="Vendredi 14 novembre matin" />
-                    <label for="date-1">Vendredi 14 novembre matin</label>
-                </div>
-
-                <div>
-                    <input type="checkbox" id="date-2" name="attendance" value="Vendredi 14 novembre après-midi" />
-                    <label for="date-2">Vendredi 14 novembre après-midi</label>
+                    <input type="checkbox" id="date-1" name="attendance" value="Vendredi 14 novembre" />
+                    <label for="date-1">Vendredi 14 novembre</label>
                 </div>
                 <div>
-                    <input type="checkbox" id="date-3" name="attendance"  value="Samedi 15 novembre matin"/>
-                    <label for="date-3">Samedi 15 novembre matin</label>
-                </div>
-                <div>
-                    <input type="checkbox" id="date-4" name="attendance" value="Samedi 15 novembre après-midi" />
-                    <label for="date-4">Samedi 15 novembre après-midi</label>
+                    <input type="checkbox" id="date-2" name="attendance" value="Samedi 15 novembre" />
+                    <label for="date-2">Samedi 15 novembre</label>
                 </div> 
             </div>
             <div class="embed-input embed-select">
@@ -124,13 +109,13 @@
                 <legend> Merci de me réserver un repas pour la pause méridienne du </legend>
 
                 <div>
-                    <input type="checkbox" id="date-5" name="lunches" value="Vendredi 14 novembre"/>
-                    <label for="date-5">Vendredi 14 novembre</label>
+                    <input type="checkbox" id="date-3" name="lunches" value="Vendredi 14 novembre"/>
+                    <label for="date-3">Vendredi 14 novembre</label>
                 </div>
 
                 <div>
-                    <input type="checkbox" id="date-6" name="lunches" value="Samedi 15 novembre"/>
-                    <label for="date-6">Samedi 15 novembre</label>
+                    <input type="checkbox" id="date-4" name="lunches" value="Samedi 15 novembre"/>
+                    <label for="date-4">Samedi 15 novembre</label>
                 </div>
             </div>
             <div class="embed-input">
@@ -142,11 +127,7 @@
     Si oui, merci de bien vouloir nous les préciser afin que nous puissions adapter au mieux votre accueil.</p>
                 <input type="text" name="accessibility">
             </div>
-            <nav>
-                <button class="inscription-btn">S'inscrire</button>
-                <a href="admin/" class="admin">Je suis admin</a>
-            </nav>
+            <button class="inscription-btn">S'inscrire</button>
         </form>
-    </main>
-</body>
-</html>
+        <img src="{%static 'images/gauche_orange.jpg'%}" class = "img-side">
+{% endblock %}
