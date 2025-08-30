@@ -126,11 +126,11 @@ USE_TZ = True
 STATIC_URL = '/static/'
 
 # Répertoire où Django collecte tous les fichiers statiques pour la production
-STATIC_ROOT = BASE_DIR / 'staticfiles'
+STATIC_ROOT = os.path.join(BASE_DIR, 'staticfiles')
 
 # Répertoires où Django cherche les fichiers statiques pendant le développement
 STATICFILES_DIRS = [
-    BASE_DIR / 'static',
+    os.path.join(BASE_DIR, 'static'),
 ]
 
 # Configuration pour WhiteNoise (service des fichiers statiques en production)
