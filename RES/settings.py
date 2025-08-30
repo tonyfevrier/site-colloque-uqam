@@ -74,13 +74,14 @@ WSGI_APPLICATION = 'RES.wsgi.application'
 
 # Database
 
+# Détection de l'environnement Heroku
 if 'DATABASE_URL' in os.environ:
-    # Déploiement → PostgreSQL
+    # Production Heroku → PostgreSQL via DATABASE_URL
     DATABASES = {
         'default': dj_database_url.config(conn_max_age=600, ssl_require=True)
-    }
+    } 
 else:
-    # Développement → SQLite ou PostgreSQL avec variables séparées
+    # Développement local → SQLite
     DATABASES = {
         'default': {
             'ENGINE': 'django.db.backends.sqlite3',
