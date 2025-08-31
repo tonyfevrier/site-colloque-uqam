@@ -8,6 +8,7 @@
 - `debug du btn de success`
 - vérifier que les enregistrements sont bons
 - essayer de l'héberger de suite
+- enlever les zigouigoui en mode téléphone
 - `améliorer css...`
 
 
