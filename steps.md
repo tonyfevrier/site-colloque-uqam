@@ -10,6 +10,7 @@
 - `essayer de l'héberger de suite`
 - `enlever les zigouigoui en mode téléphone`
 - `améliorer css, admin à droite, titre de la page à changer en Inscription ou programme`
+- `inverser inscr et prog et en mode portable diminuer la police de la nav bar`
 
 
 

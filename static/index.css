@@ -119,9 +119,19 @@ nav{
     margin: 10px 0;
 }
 
-
-
 .nav-link{
+    cursor: pointer;
+    text-align: center;
+    text-decoration: none;
+    color: white;
+    padding:11px;
+}
+
+.nav-link:hover{
+    background-color: orange;
+}
+
+.nav-link-r{
     cursor: pointer;
     text-align: center;
     text-decoration: none;
@@ -129,7 +139,7 @@ nav{
     padding:10px;
 }
 
-.nav-link:hover{
+.nav-link-r:hover{
     background-color: orange;
 }
 
@@ -182,6 +192,7 @@ h2{
     .img-side{
         width: 100%;
         height: 700px;
+    }
 }
 
 @media screen and (max-width: 816px) { 
@@ -201,5 +212,10 @@ h2{
 @media screen and (max-width: 640px) { 
     select, input[type="text"], input[type="email"]{
         width: 100%;
+    }
+
+    .nav-link, .nav-link-r{
+        font-size: small;
+        padding: 12px;
     }
 }
