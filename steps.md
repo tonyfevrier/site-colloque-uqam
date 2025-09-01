@@ -6,10 +6,10 @@
 - `écrire la vue d'inscription`
 - `voir pour exporter les données après inscription`
 - `debug du btn de success`
-- vérifier que les enregistrements sont bons
-- essayer de l'héberger de suite
-- enlever les zigouigoui en mode téléphone
-- `améliorer css...`
+- `vérifier que les enregistrements sont bons`
+- `essayer de l'héberger de suite`
+- `enlever les zigouigoui en mode téléphone`
+- `améliorer css, admin à droite, titre de la page à changer en Inscription ou programme`
 
 
 

@@ -6,13 +6,16 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="{% static 'index.css' %}">
-    <title>Document</title>
+    {% block title %}
+    {% endblock %}
 </head>
 <body>
     <header> 
         <nav>
-            <a href="{% url 'program' %}" class="nav-link">Programme</a>
-            <a href="{% url 'index' %}" class="nav-link">Inscription</a>
+            <div>
+                <a href="{% url 'program' %}" class="nav-link">Programme</a>
+                <a href="{% url 'index' %}" class="nav-link">Inscription</a>
+            </div>
             <a href="/admin/" class="nav-link">Admin</a>
         </nav>
         <img src="{% static 'images/Diapositive2.JPG' %}" width="100%" height="auto" alt="colloque" class="colloque">

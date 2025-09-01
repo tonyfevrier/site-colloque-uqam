@@ -111,12 +111,15 @@ h1{
 nav{
     display: flex;
     align-items: center;
+    justify-content: space-between;
     width: 100%;
     background-color: orangered;
     height: 40px;
     outline: none;
     margin: 10px 0;
 }
+
+
 
 .nav-link{
     cursor: pointer;
@@ -175,6 +178,12 @@ h2{
     }
 }
 
+@media screen and (max-width: 917px) { 
+    .img-side{
+        width: 100%;
+        height: 700px;
+}
+
 @media screen and (max-width: 816px) { 
     .exemple{
         width: 100%;
@@ -182,6 +191,10 @@ h2{
 
     h1{
         padding-left: 30px;
+    }
+
+    .img-side{
+        display: none;
     }
 }
 
