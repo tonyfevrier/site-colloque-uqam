@@ -1,7 +1,9 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
 *{
     box-sizing: border-box;
     margin : 0;
-    font-family: Helvetica, 'Times New Roman', Times, Georgia; 
+    font-family: Poppins, Helvetica, 'Times New Roman', Times, Georgia; 
 }
 
 :root{
@@ -27,13 +29,14 @@ main {
 }
 
 .img-side-inscription{
-    width: 200px;
-    height: 600px;
+    margin-right: 100px;
+    width: 300px;
+    height: 800px;
 }
 
 .img-side-prog{
-    width: 200px;
-    height: 600px;
+    width: 300px;
+    height: 800px;
 }
 
 .star{
@@ -98,22 +101,25 @@ input[type="text"], input[type="email"]{
 .exemple{
     font-style: italic;
     font-size: 13.5px;
-    width: 50%;
+    width: 100%;
 }
 
-h1{
+.inscription-title{
     height: 100px;
     margin-top: 10px;
     background-image: url('images/Diapositive4.JPG');
-    background-size: contain;
-    background-position: center;
+    background-size:800px;
+    background-position: 120px;
     background-repeat: no-repeat;
+    text-transform: uppercase;
     padding: 20px;
     padding-left: 150px;
     overflow: hidden;
     text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
     position: relative;
     z-index: 10; /* Couche supérieure */
+    font-weight: 400;
+    color: white;
 }
 
 nav{
@@ -128,11 +134,13 @@ nav{
 }
 
 .nav-link{
+    display: inline-block;
     cursor: pointer;
     text-align: center;
     text-decoration: none;
     color: white;
-    padding:11px;
+    height:40px;
+    padding:8px;
 }
 
 .nav-link:hover{
@@ -140,11 +148,13 @@ nav{
 }
 
 .nav-link-r{
+    display: inline-block;
     cursor: pointer;
     text-align: center;
     text-decoration: none;
     color: white;
-    padding:10px;
+    height:40px;
+    padding:8px;
 }
 
 .nav-link-r:hover{
@@ -200,8 +210,10 @@ h2{
         width: 100%;
     }
 
-    h1{ 
+    .inscription-title{ 
         font-size:x-large;
+        background-size: 600px;
+        background-position: 120px;
     }
 
     .img-side-prog{
@@ -211,9 +223,8 @@ h2{
 }
 
 @media screen and (max-width: 917px) { 
-    .img-side{
-        width: 100%;
-        height: 700px;
+    .img-side-inscription{
+        display: none;
     }
 }
 
@@ -222,13 +233,12 @@ h2{
         width: 100%;
     }
 
-    h1{
+    .inscription-title{
         padding-left: 30px;
+        background-position: left;
     }
 
-    .img-side{
-        display: none;
-    }
+    
 }
 
 @media screen and (max-width: 640px) { 
