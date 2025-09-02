@@ -16,16 +16,24 @@ body{
 
 header {
     margin: 50px;
+    margin-bottom: 0;
 }
 
 main {
     margin:50px;
+    margin-top: 0;
     display: flex;
+    justify-content: space-between;
 }
 
-.img-side{
-    width: 300px;
-    height: 700px;
+.img-side-inscription{
+    width: 200px;
+    height: 600px;
+}
+
+.img-side-prog{
+    width: 200px;
+    height: 600px;
 }
 
 .star{
@@ -178,6 +186,15 @@ h2{
     margin-top: -60px;
 }
 
+.program{
+    width:900px;
+}
+
+.img-prog{
+    display: block;
+    width:100%;
+}
+
 @media screen and (max-width: 1035px) { 
     body{
         width: 100%;
@@ -186,6 +203,11 @@ h2{
     h1{ 
         font-size:x-large;
     }
+
+    .img-side-prog{
+        display: none;
+    }
+
 }
 
 @media screen and (max-width: 917px) { 
