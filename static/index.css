@@ -28,6 +28,11 @@ main {
     justify-content: space-between;
 }
 
+.success-message{
+    margin-top: 20px;
+    font-size: large;
+}
+
 .img-side-inscription{
     margin-right: 100px;
     width: 300px;
