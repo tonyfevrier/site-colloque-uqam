@@ -9,8 +9,7 @@
 {% block header %}
     <img src="{% static 'images/Diapositive3.JPG' %}" width="100%" height="auto" alt="liseret" class="liseret">
     <h1 class="inscription-title">Inscription Colloque 2025 </h1>
-    <p class="intro">Le Colloque « La recherche comme levier pour mieux enseigner : Innovations et résultats en éducation aux sciences »
-        se tiendra les vendredi 14 novembre et 15 novembre 2025 sur le site de l’Université Paris-Saclay (en collaboration avec l'Université du Québec à Montréal).</p>
+    <p class="intro">Le Colloque <span>  « La recherche comme levier pour mieux enseigner : Innovations et résultats en éducation aux sciences » </span> est coorganisé par l’Université du Québec à Montréal et l’Université Paris-Saclay. Il se tiendra les vendredi 14 et samedi 15 novembre 2025 sur le Plateau de Saclay, au sein du campus de l’Université Paris-Saclay.</p>
     <p class="intro">La participation est gratuite, dans la limite des places disponibles.</p>
     <p class="mail-intro">Contact : <span>moyon.marine@uqam.ca</span></p> 
 {% endblock%}
@@ -40,7 +39,7 @@
                 </select>
             </div>
             <div class="embed-input">
-                <p>Si vous avez répondu autre, vous pouvez préciser ici</p>
+                <p>Si vous avez répondu autre, il vous est possible de préciser ici</p>
                 <input type="text" name="other-gender">
             </div>
             <div class="embed-input">
@@ -65,11 +64,11 @@
                 </select>
             </div>
             <div class="embed-input">
-                <p>Si vous avez répondu autre, vous pouvez préciser ici</p>
+                <p>Si vous avez répondu autre, il vous est possible de préciser ici</p>
                 <input type="text" name="other-job">
             </div>
             <div class="embed-input">
-                <p>Etablissement ou Lieu d’étude si vous êtes étudiant·es/doctorant·e <span class="star">*</span></p>
+                <p>Etablissement ou lieu d’étude si vous êtes étudiant·e/doctorant·e <span class="star">*</span></p>
                 <p class="exemple">
                     Par exemple : 
                     <p class="exemple"> France, Orsay, Université Paris-Saclay, UFR Pharmacie</p> 
@@ -105,7 +104,7 @@
                 <select name="role" id="role-select" required>
                     <option value="" disabled selected>--Choisissez une option--</option>
                     <option value="en tant qu’auditeur·rice uniquement">en tant qu’auditeur·rice uniquement</option>
-                    <option value="Soumettre une proposition de communication">Soumettre une proposition de communication</option>
+                    <option value="en soumettant une proposition de communication (communication orale et/ou affichée sous forme de poster)">en soumettant une proposition de communication (communication orale et/ou affichée sous forme de poster)</option>
                 </select>
             </div>
             <div class="embed-input">
@@ -126,7 +125,7 @@
                 <input type="text" name="allergy">
             </div>
             <div class="embed-input">
-                <p>PSH / PMR -  Avez-vous des besoins spécifiques liés à l’accessibilité (mobilité, audition, vision, etc.) ?
+                <p>PSH / PMR -  Avez-vous des besoins spécifiques liés à l’accessibilité (e.g. mobilité, audition, vision) ?
     Si oui, merci de bien vouloir nous les préciser afin que nous puissions adapter au mieux votre accueil.</p>
                 <input type="text" name="accessibility">
             </div>

@@ -74,6 +74,11 @@ select{
     margin: 10px 0;
 }
 
+.intro span{
+    font-weight: bold;
+    font-style: italic;
+}
+
 .mail-intro{
     color: orangered;
     font-weight: 600;
