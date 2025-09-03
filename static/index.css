@@ -127,7 +127,7 @@ nav{
     align-items: center;
     justify-content: space-between;
     width: 100%;
-    background-color: orangered;
+    background-color: rgb(243, 84, 35);
     height: 40px;
     outline: none;
     margin: 10px 0;
@@ -165,7 +165,7 @@ nav{
     height: var(--input-height);
     width: 100px;
     color:white;
-    background-color: orangered;
+    background-color: rgb(243, 84, 35);
     cursor: pointer;
     margin-right: 40px;
 }
@@ -177,7 +177,7 @@ nav{
     height: var(--input-height);
     width: 140px;
     color:white;
-    background-color: orangered;
+    background-color: rgb(243, 84, 35);
     cursor: pointer;
     text-decoration: none;
     border: solid gray 2px;
