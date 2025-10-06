@@ -1,9 +1,13 @@
-document.addEventListener('DOMContentLoaded', changeAdress);
+document.addEventListener('DOMContentLoaded', () => {
+    const dialog = document.querySelector('dialog');
+    alertNewAdress(dialog);
+    dialog.querySelector('button').addEventListener('click', () => dialog.close());
 
-function changeAdress(){
+});
+
+function alertNewAdress(dialog){
     const lastUrl = document.referrer;
     if (!lastUrl.endsWith("/program/")){
-        const message = "!!! ATTENTION IMPORTANT ; CHANGEMENT DE LIEU !!! : l’événement ne se déroulera plus sur le site Henri Moissan, mais au niveau du Bâtiment LUMEN, situé à quelques mètres seulement. Un parking sera mis à votre disposition. ";
-        alert(message);
+        dialog.showModal(); 
     }
 }
