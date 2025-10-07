@@ -66,9 +66,10 @@
 .time {
     padding: 0 0px;
     min-width: 120px;
-    text-align: center;
+    text-align: left;
     font-size: 0.9em;
     flex-shrink: 0;
+    margin-left: 10px;
 }
  
 
