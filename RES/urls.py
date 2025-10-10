@@ -23,5 +23,6 @@ urlpatterns = [
     path('', views.index, name="index"),
     path('register/', views.register, name="register"),
     path('success/', views.registered, name="registered"),
-    path('program/', views.program, name="program"),
+    path('program/', views.program_factorized, name="program"),
+    path('summary/', views.summary, name="summary"),
 ]

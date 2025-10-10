@@ -1,0 +1,155 @@
+[
+    {
+        "id": 1,
+        "title": "Café", 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "Dès 9:00", 
+        "descriptif": "" 
+    },
+
+    {
+        "id": 2,
+        "title": "Discours de bienvenue", 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "09:20 - 09:30", 
+        "descriptif": "Représentant·es de l’École Universitaire de Premier Cycle (EU1C) et de la Graduate School Éducation, Formation et Enseignement (GS ÉFE)" 
+    },
+
+    {
+        "id": 3,
+        "title": "Présentation du Programme", 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "09:30 - 09:40", 
+        "descriptif": "Comité organisateur" 
+    },
+
+    {
+        "id": 4,
+        "title": "Conférence inaugurale 1" , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "09:40 - 10:25", 
+        "descriptif": "Patrice Potvin (Pr.), Université du Québec à Montréal (UQAM)" 
+    },
+ 
+    {
+        "id": 5,
+        "title": "Conférence inaugurale 2" , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "10:30 - 11:15" , 
+        "descriptif": "Gilles Uhlrich, Pia Henaff-Pineau (Enseignants-chercheurs), Université Paris-Saclay"  
+    },
+
+    {
+        "id": 6,
+        "title": "Pause Café - Réseautage"  , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "11:15 - 11:45", 
+        "descriptif": "Déambulation posters"  
+    },
+               
+    {
+        "id": 7,
+        "title": "'Parole aux enseignant·es' (1) - Présentations de travaux de recherche" , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "11:45 - 12:45" , 
+        "descriptif": "Enseignant·es au niveau universitaire (2 sessions en parallèle)"  
+    },
+
+    {
+        "id": 8,
+        "title": "Pause déjeuner - Réseautage" , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "12:45 - 13:45" , 
+        "descriptif": ""  
+    },
+
+    {
+        "id": 9,
+        "title": "'Parole aux enseignant·es' (2) - Présentations de travaux de recherche" , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "13:45 - 14:45" , 
+        "descriptif": "Enseignant·es au niveau secondaire (2 sessions en parallèle)"  
+    },
+
+    {
+        "id": 10,
+        "title": "'Parole aux enseignant·es' (3) - Présentations de travaux de recherche" , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "14:50 - 15:50" , 
+        "descriptif": "Enseignant·es au niveau universitaire (2 sessions en parallèle)"  
+    },
+
+    {
+        "id": 11,
+        "title": "Panel - Les recherches participatives en éducation : regards croisés et expériences partagées" , 
+        "date": "Vendredi 14 novembre", 
+        "time_interval": "15:55 - 16:45" , 
+        "descriptif": ""  
+    },
+
+    {
+        "id": 11,
+        "title": "Café", 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "Dès 10:15", 
+        "descriptif": "" 
+    },
+
+    {
+        "id": 12,
+        "title": "Mot du Comité Organisateur", 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "10:25 - 10:35", 
+        "descriptif": ""  
+    },
+
+    {
+        "id": 13,
+        "title": "Table ronde" , 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "10:40 - 11:40" , 
+        "descriptif": ""  
+    },
+ 
+    {
+        "id": 14,
+        "title": "'Parole aux enseignant·es' (4) - Présentations de travaux de recherche" , 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "11:45 - 12:45" , 
+        "descriptif": "Enseignant·es au niveau secondaire (3 sessions en parallèle)"  
+    },
+
+    {
+        "id": 15,
+        "title": "Pause déjeuner - Réseautage / Visite possible du Campus de l’Université Paris-Saclay" , 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "12:45 - 13:45" , 
+        "descriptif": ""  
+    },
+
+    {
+        "id": 16,
+        "title": "Conférence thématique" , 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "13:45 - 14:25" , 
+        "descriptif": "Bénédicte Boissard (PhD), Marine Moyon (PhD), Université du Québec à Montréal"  
+    },
+
+
+    {
+        "id": 17,
+        "title": "'Parole aux enseignant·es' (5) - Présentations de travaux de recherche" , 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "14:30 - 15:30" , 
+        "descriptif": "Enseignant·es au niveau primaire ou secondaire (3 sessions en parallèle)"  
+    },
+    
+    {
+        "id": 18,
+        "title": "Synthèse et Discours de clôture de l’évènement" , 
+        "date": "Samedi 15 novembre", 
+        "time_interval": "15:35 - 16:00" , 
+        "descriptif": "Comité organisateur"  
+    }
+
+]

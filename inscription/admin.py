@@ -1,5 +1,5 @@
 from django.contrib import admin
-from inscription.models import Inscription
+from inscription.models import Inscription, Session, Speaker
 from django.http import HttpResponse
 from openpyxl import Workbook
 
@@ -51,4 +51,7 @@ class InscriptionAdmin(admin.ModelAdmin):
     list_filter = ("gender", "job", "teaching_level")
     search_fields = ("name", "surname", "mail", "institution")
     actions = [export_inscriptions_xlsx]
+
+admin.site.register(Session)
+admin.site.register(Speaker)
 

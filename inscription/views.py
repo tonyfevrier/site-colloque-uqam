@@ -1,7 +1,8 @@
 from django.shortcuts import render, redirect
 from inscription.models import Inscription
 from django.urls import reverse
-from inscription.models import Inscription
+from django.http import JsonResponse
+from inscription.models import Inscription, Session, Speaker
 
 import json
 
@@ -40,4 +41,39 @@ def registered(request):
     
 def program(request):
     return render(request, "programme.html")
+
+def program_factorized(request):
+    friday_sessions = Session.objects.filter(date="Vendredi 14 novembre")
+    saturday_sessions = Session.objects.filter(date="Samedi 15 novembre")
+    context = {"friday_sessions": friday_sessions,
+               "saturday_sessions": saturday_sessions}
+    return render(request, "programme_factorized.html", context=context)
+
+def summary(request): 
+    data = json.loads(request.body)
+    session = Session.objects.get(id=data["id"])
+    speakers = Speaker.objects.filter(session=session) 
+    
+    speakers_data = [
+        {
+            "name": speaker.name,
+            "affiliation": speaker.affiliation,
+            "summary": speaker.summary,
+            "title": speaker.title
+        } 
+        for speaker in speakers
+    ]
+ 
+    response_data = {
+        "session": {
+            "id": session.id,
+            "title": session.title,
+            "date": session.date,
+            "time_interval": session.time_interval,
+            "descriptif": session.descriptif
+        },
+        "speakers": speakers_data
+    }
+
+    return JsonResponse(response_data)
 

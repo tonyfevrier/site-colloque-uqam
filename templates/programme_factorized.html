@@ -1,0 +1,65 @@
+{% extends 'layout.html' %}
+{% load static %}
+
+{% block title %}
+    <title>Programme</title>
+{% endblock %}
+
+{% block header %}
+    <meta name="csrf-token" content="{{ csrf_token }}">
+    <link rel="stylesheet" href="{% static 'programme.css' %}">
+{% endblock %}
+
+{% block main %}
+    <div class="programme-container">
+        <h1 class="programme-title">Programme prévisionnel</h1>
+        
+        <div class="day-section">
+            <h2 class="day-title">Vendredi 14 novembre</h2>
+            
+            <div class="session">
+                {% for session in friday_sessions %}
+                    <a id={{session.id}} class="time-slot">
+                        <span class="time">{{session.time_interval}}</span>
+                        <div class="event">
+                            <h3>{{session.title}} </h3>
+                            <p class="location">{{session.descriptif}}</p>
+                        </div>
+                    </a>
+                {% endfor %}
+            </div>
+        </div>
+        
+        <div class="day-section">
+            <h2 class="day-title">Samedi 15 novembre</h2>
+            <div class="session">
+                {% for session in saturday_sessions %}
+                    <a id={{session.id}} class="time-slot">
+                        <span class="time">{{session.time_interval}}</span>
+                        <div class="event">
+                            <h3>{{session.title}} </h3>
+                            <p class="location">{{session.descriptif}}</p>
+                        </div>
+                    </a>
+                {% endfor %}
+
+            </div>
+        </div>
+        
+    </div>
+    <img src="{%static 'images/rognage_parfait_vert.jpg'%}" class = "img-side-prog">
+
+    <dialog class="modal-speak-infos">
+        <div class="modal-header">
+            <p class="modal-hour"></p>
+            <p class="modal-title"></p>
+        </div>
+        <div class="modal-speakers"></div>
+        <button class="close-modal"> Fermer </button>
+    </dialog>
+{% endblock %}
+
+{% block script%}
+    <script src="{%static 'program.js'%}"></script>
+{% endblock %}
+

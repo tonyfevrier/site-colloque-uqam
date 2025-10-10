@@ -45,15 +45,25 @@
 
 /* Sessions */
 .session {
-    padding: 20px;
     background-color: #f5f3f0;
+    width: 100%;
+}
+
+.session :first-child{
+    padding-top: 10px;
 }
 
 /* Créneaux horaires */
 .time-slot {
     display: flex;
-    margin-bottom: 20px;
+    padding: 0 20px 20px 20px;
     align-items: flex-start;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.time-slot:hover{
+    background-color: rgb(229, 228, 228);
 }
 
 .time-slot:last-child {
@@ -70,6 +80,7 @@
     font-size: 0.9em;
     flex-shrink: 0;
     margin-left: 10px;
+    color: black;
 }
  
 
@@ -129,6 +140,46 @@
     font-size: 0.9em;
     margin: 0;
 }
+
+
+
+.modal-header{
+    display: flex;
+    margin: 20px 0;
+}
+
+.modal-header p{
+    font-weight: 600;
+    padding: 0 20px;
+}
+
+.speaker-infos{
+    margin:20px;
+}
+
+.speaker-title{
+    font-weight: 600;
+}
+
+.speaker-infos p {
+    color: black;
+}
+
+.speaker-coordinates {
+    display: flex;
+    justify-content: space-between;
+}
+
+.speaker-coordinates p{
+    font-weight: 600;
+    color:black;
+}
+
+
+
+
+
+
 
 /* Responsive */
 @media (max-width: 768px) {

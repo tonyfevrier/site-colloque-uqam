@@ -16,3 +16,21 @@ class Inscription(models.Model):
     accessibility = models.TextField(default='')
     allergy = models.TextField(default='')
 
+
+class Session(models.Model):
+    id = models.IntegerField(primary_key=True)
+    title = models.CharField(max_length=100, default='')
+    date = models.CharField(max_length=100, default='')
+    time_interval = models.CharField(max_length=50, default='')
+    descriptif = models.TextField(default="", blank=True)
+
+
+class Speaker(models.Model):
+    session = models.ForeignKey(Session, on_delete=models.CASCADE)
+    name = models.CharField(max_length=50, default='')
+    affiliation = models.CharField(max_length=100, default='')
+    title = models.CharField(max_length=100, default='')
+    summary = models.TextField(default="", blank=True)
+    
+
+
