@@ -24,13 +24,28 @@ class Session(models.Model):
     time_interval = models.CharField(max_length=50, default='')
     descriptif = models.TextField(default="", blank=True)
 
-
+"""
 class Speaker(models.Model):
     session = models.ForeignKey(Session, on_delete=models.CASCADE)
     name = models.CharField(max_length=50, default='')
     affiliation = models.CharField(max_length=100, default='')
     title = models.CharField(max_length=100, default='')
     summary = models.TextField(default="", blank=True)
-    
+"""
+
+class Speaker(models.Model):
+    id = models.IntegerField(primary_key=True)
+    name = models.TextField(default='')  
+    surname = models.TextField(default='')
+    affiliation = models.CharField(max_length=100, default='')
+    mail = models.TextField(max_length=50, default='') 
+
+class Summary(models.Model):
+    id = models.IntegerField(primary_key=True)
+    session = models.ForeignKey(Session, on_delete=models.CASCADE)
+    speakers = models.ManyToManyField(Speaker, related_name='summaries')
+    title = models.CharField(max_length=100, default='')
+    content = models.TextField(default="", blank=True)
+
 
 

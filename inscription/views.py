@@ -2,7 +2,7 @@ from django.shortcuts import render, redirect
 from inscription.models import Inscription
 from django.urls import reverse
 from django.http import JsonResponse
-from inscription.models import Inscription, Session, Speaker
+from inscription.models import Inscription, Session, Summary, Speaker
 
 import json
 
@@ -52,19 +52,9 @@ def program_factorized(request):
 def summary(request): 
     data = json.loads(request.body)
     session = Session.objects.get(id=data["id"])
-    speakers = Speaker.objects.filter(session=session) 
-    
-    speakers_data = [
-        {
-            "name": speaker.name,
-            "affiliation": speaker.affiliation,
-            "summary": speaker.summary,
-            "title": speaker.title
-        } 
-        for speaker in speakers
-    ]
+    summaries = get_summaries_of_(session)
  
-    response_data = {
+    session_data = {
         "session": {
             "id": session.id,
             "title": session.title,
@@ -72,8 +62,35 @@ def summary(request):
             "time_interval": session.time_interval,
             "descriptif": session.descriptif
         },
-        "speakers": speakers_data
+        "summaries": summaries
     }
 
-    return JsonResponse(response_data)
+    return JsonResponse(session_data)
 
+def get_summaries_of_(session):
+    summaries = Summary.objects.filter(session=session)
+
+    summaries_data = {}
+    for summary in summaries:
+        speakers = get_speakers_of_(summary)
+
+        summaries_data[summary.id]= {
+            "title": summary.title,
+            "content": summary.content,
+            "speakers_data": speakers
+        }
+    return summaries_data
+
+def get_speakers_of_(summary):
+    speakers_object = summary.speakers_object
+
+    speakers = [
+        {
+            "name": speaker.name,
+            "surname": speaker.surname,
+            "affiliation": speaker.affiliation,
+            "mail": speaker.mail
+        } 
+        for speaker in speakers_object
+    ]
+    return speakers
