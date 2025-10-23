@@ -1,5 +1,5 @@
 from django.contrib import admin
-from inscription.models import Inscription, Session, Speaker
+from inscription.models import Inscription, Session, Summary, Speaker
 from django.http import HttpResponse
 from openpyxl import Workbook
 
@@ -54,4 +54,5 @@ class InscriptionAdmin(admin.ModelAdmin):
 
 admin.site.register(Session)
 admin.site.register(Speaker)
+admin.site.register(Summary)
 

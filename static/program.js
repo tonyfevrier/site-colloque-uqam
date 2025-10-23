@@ -1,7 +1,31 @@
 document.addEventListener('DOMContentLoaded', () => {
+    const tooltip = document.createElement('div');
+    tooltip.className = 'tooltip';
+    tooltip.textContent = 'Découvrez les résumés ici';
+    document.body.appendChild(tooltip);
+
     document.querySelectorAll('.time-slot').forEach((timeSlot) => {
+        // Événement mouseenter (survol)
+        timeSlot.addEventListener('mouseenter', (e) => {
+            tooltip.classList.add('visible');
+        });
+
+        // Événement mousemove (suit le curseur)
+        timeSlot.addEventListener('mousemove', (e) => {
+            tooltip.style.left = e.clientX + 'px';
+            tooltip.style.top = e.clientY + 'px';
+        });
+
+        // Événement mouseleave (quitter)
+        timeSlot.addEventListener('mouseleave', () => {
+            tooltip.classList.remove('visible');
+        });
+
         timeSlot.addEventListener("click", (event) => {
             event.preventDefault();
+            tooltip.classList.remove('visible');
+
+
             fetch("../summary/", {
                 method: 'POST',
                 headers: {
@@ -23,23 +47,37 @@ function showSummaryElement(data){
     const modal = document.querySelector('dialog');
     modal.querySelector('.modal-title').textContent = data.session.title;
     modal.querySelector('.modal-hour').textContent = data.session.time_interval;
-    const speakersContainer = modal.querySelector(".modal-speakers");
-    speakersContainer.innerHTML = '';   
-
-    for (let speaker of data.speakers){
-        const speaker_summary = document.createElement('div');
-        speaker_summary.className = "speaker-infos";
-        speaker_summary.innerHTML = `<div class='speaker-coordinates'>
-                                        <p>${speaker.name}</p>
-                                        <p>${speaker.affiliation}</p>
-                                     </div>
-                                     <p class="speaker-title">${speaker.title}
-                                     <p>${speaker.summary}</p>`;
-    
-        speakersContainer.appendChild(speaker_summary);
-    }
+    addSummariesToModal(data);
     modal.showModal();
+    modal.scrollTo({ top: 0, behavior: 'smooth' });
+    
     modal.querySelector('button').addEventListener("click", () => modal.close());
+}
+
+function addSummariesToModal(data){
+    const summariesContainer = document.querySelector(".modal-summaries");
+    summariesContainer.innerHTML = '';   
+    for (let [summaryId, summary] of Object.entries(data.summaries)){
+        const summaryElement = document.createElement('div');
+        summaryElement.className = "summary-infos";
+        summaryElement.innerHTML = `<div class='speakers-coordinates-${summaryId}'></div>
+                                    <p class="speaker-title">${summary.title}
+                                    <p>${summary.content}</p>`;
+        
+        summariesContainer.appendChild(summaryElement);
+        addSpeakersToSpeakersElement(summaryId, summary)   
+    }
+}
+
+function addSpeakersToSpeakersElement(summaryId, summary){
+    const speakersContainer = document.querySelector(`.speakers-coordinates-${summaryId}`);
+    for (let speaker of summary.speakers_data) {
+        const speakerElement = document.createElement('div');
+        speakerElement.className = "speaker-coordinates";
+        speakerElement.innerHTML = `<p>${speaker.name} ${speaker.surname}</p>
+                                    <p class="speaker-affiliation">${speaker.affiliation}</p>`;
+        speakersContainer.appendChild(speakerElement);
+    }
 }
 
 function getCookie(name) {

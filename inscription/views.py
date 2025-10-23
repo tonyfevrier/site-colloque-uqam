@@ -82,8 +82,6 @@ def get_summaries_of_(session):
     return summaries_data
 
 def get_speakers_of_(summary):
-    speakers_object = summary.speakers_object
-
     speakers = [
         {
             "name": speaker.name,
@@ -91,6 +89,6 @@ def get_speakers_of_(summary):
             "affiliation": speaker.affiliation,
             "mail": speaker.mail
         } 
-        for speaker in speakers_object
+        for speaker in summary.speakers.all()
     ]
     return speakers

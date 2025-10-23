@@ -1,323 +1,213 @@
 [
     {
-        "session": 42580, 
-        "speakers": [1, 12], 
-        "title": "Au pays de Candy", 
-        "content": "Aujourd'hui Emmanuel a nommé son 2522ème premier ministre."
+        "id": 1,
+        "session": 9, 
+        "speakers": [1,2,3], 
+        "title": "Conflits cognitifs et changements conceptuels sur la masse volumique", 
+        "content": "Cette recherche examine les difficultés persistantes des élèves de 3e secondaire à comprendre la masse volumique. Elle explore l’impact de trois stratégies pédagogiques distinctes : une approche sans conflit cognitif, une démonstration guidée par l’enseignant, et une expérimentation en équipe. Neuf groupes d’étudiant·es, répartis selon trois personnes enseignantes, ont participé à l’étude et se sont vus assigner aléatoirement à l’une des trois approches. Des tests diagnostiques ont été administrés avant, après et à la fin de la séquence afin de suivre l’évolution des apprentissages. L’analyse met en lumière des éléments clés liés aux interactions entre élèves, à la rétroaction enseignante et aux choix pédagogiques selon les objectifs visés. Cette exploration soulève des pistes prometteuses pour enrichir les pratiques d’enseignement des sciences au secondaire."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 2,
+        "session": 9, 
+        "speakers": [4], 
+        "title": "Comprendre la pression, sans pression!", 
+        "content": "En tant que personnes enseignantes, il n’est pas rare de constater que le concept de pression dans les fluides et les gaz pose problème. Cette étude visait à mesurer l’impact d'une séquence pédagogique conçues pour favoriser le changement conceptuel relatif à la notion de pression, auprès d’élèves de 3e secondaire au Québec]. Pour ce faire, un prétest et un post-test — chacun comprenant cinq questions — ont été administrés avant et après l’intervention pédagogique. L’analyse statistique inférentielle met en évidence une amélioration significative pour quatre des cinq questions. Ces résultats exploratoires soulignent l’importance de contextualiser les apprentissages et de diversifier les stratégies d’enseignement pour favoriser la révision des conceptions erronées liées à ce concept."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 3,
+        "session": 15, 
+        "speakers": [5], 
+        "title": "Osmose et diffusion : un passage au travers de la membrane", 
+        "content": "Dans le cadre de notre pratique enseignante, il n’est pas rare d’observer que de nombreux élèves peinent à représenter et à expliquer les phénomènes d’osmose et de diffusion. Malgré la diversité des approches pédagogiques mises en œuvre, certaines erreurs persistent, soulevant une question : relèvent-elles de conceptions préexistantes ou de la complexité du concept ? Ce projet examine la manière dont les élèves comprennent le vocabulaire associé à ces phénomènes — par exemple soluté, solvant et membrane cellulaire — ainsi que le rôle de ces éléments dans l’osmose et la diffusion. Il évalue également l’effet d’une séquence combinant un laboratoire expérimental et un enseignement plus traditionnel sur le changement conceptuel. Les résultats montrent que plusieurs élèves perçoivent la membrane comme une barrière totale ou un passage à sens unique."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 4,
+        "session": 9, 
+        "speakers": [6], 
+        "title": "Conceptions d’élèves du secondaire sur la nature et la géométrie du vecteur force", 
+        "content": "En tant qu’enseignante en sciences, il est courant d’observer que la force est réduite à sa dimension scalaire et que la représentation géométrique des vecteurs n’est pas interprétée de façon adéquate. Cette étude visait à examiner les conceptions des élèves de 4e secondaire en lien avec la notion de vecteur force. Pour ce faire, un questionnaire à choix multiple a été administré à 24 élèves. L’analyse des réponses révèle des erreurs récurrentes, notamment liées à la compréhension de la nature vectorielle de la force, et à l'origine de difficultés d’interprétation et de calcul. Ces observations serviront à ajuster les pratiques pédagogiques afin de mieux soutenir le développement conceptuel des élèves en physique."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 5,
+        "session": 15, 
+        "speakers": [7], 
+        "title": "De la notion de force aux lois de Newton … Comment optimiser le chemin conceptuel ?", 
+        "content": "Au fondement de la mécanique classique, les lois de Newton demeurent souvent mal assimilées en raison des conceptions intuitives, mais non scientifiques, que les apprenants développent au sujet des forces et du mouvement. Une recherche diagnostique a été menée à l’aide d’un questionnaire visant à identifier les principales difficultés conceptuelles liées à la nature interactive des forces et à leurs effets sur les mouvements. L’analyse des réponses a permis de dégager les éléments cognitifs et perceptuels qui alimentent la majorité des conceptions erronées. Sur cette base, des expériences ciblées ont été conçues afin d’atténuer l’influence de ces représentations initiales et de favoriser l’émergence d’une compréhension fondée sur des démonstrations contre-intuitives. Cette démarche a conduit à une phase de recherche-développement intégrant ces activités dans des séquences pédagogiques améliorées, conçues pour maximiser le gain d’apprentissage. Les résultats obtenus s’avèrent très encourageants et témoignent d’un progrès notable dans la conceptualisation des lois de Newton par les apprenants."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 6,
+        "session": 9, 
+        "speakers": [8], 
+        "title": "Le langage des aimants : explorer les subtilités du magnétisme", 
+        "content": "Cette étude comparative s’appuie sur le modèle Prédictions–Observations–Explications (POE). Elle vise à examiner les conceptions initiales prédominantes en magnétisme et en électromagnétisme chez des élèves de 4e secondaire, ainsi qu’à favoriser leur développement conceptuel. Deux groupes ont été constitués, chacun vivant une condition : le premier (n = 24) s’est vu administrer un test avant de participer à l’activité POE, tandis que le second (n = 27) a réalisé ces étapes dans l’ordre inverse. Les résultats révèlent des gains d’apprentissage significatifs dans les deux conditions, sans différence notable entre les interventions, suggérant que le modèle POE constitue un levier pertinent pour renforcer la compréhension des phénomènes magnétiques à ce niveau scolaire."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 7,
+        "session": 15, 
+        "speakers": [9], 
+        "title": "Les bases du pH : préconception des élèves de 17 ans", 
+        "content": "Cette recherche diagnostique se base sur les apprentissages antérieurs des élèves concernant les solutions neutres et l’échelle de pH afin d’en faire ressortir les conceptions alternatives. Des entrevues, utilisées pour élaborer un questionnaire, ont permis d'identifier, chez plusieurs élèves, différentes conceptions erronées, telles que :   la température n’influence aucunement le pH d’une solution ; les acides ne peuvent être neutralisés que par des bases ; tous les indicateurs acido-basiques deviennent nécessairement bleus avec les bases ont été rapporté par plusieurs élèves. Celles-ci pourraient, éventuellement, être neutralisées dans une recherche ultérieure."
+    },
+
+
+    {
+        "id": 8,
+        "session": 10, 
+        "speakers": [14, 10, 11], 
+        "title": "Transformer l’enseignement de l’IA en Génie mécanique : une démarche collaborative et réflexive", 
+        "content": "Cette communication présente une recherche-action pour transformer une unité d’enseignement d’informatique en 5ᵉ année de Génie mécanique. L’enseignant-chercheur, accompagné par l’équipe CAPSULE de Sorbonne Université, a identifié une problématique majeure : les étudiantes et étudiants peinaient à relier les objectifs du cours à leur futur métier, dans un dispositif centré sur la transmission magistrale. La démarche a conduit à repenser les apprentissages et les évaluations autour de projets contextualisés, favorisant une pédagogie active. Les observations et enquêtes mettent en évidence un engagement renforcé et une meilleure appropriation des enjeux de l’IA, soulignant la richesse d’une co-construction fondée sur l’analyse des besoins, l’expérimentation partagée et la réflexivité."
+    },
+
+
+
+
+
+
+    {
+        "id": 9,
+        "session": 18, 
+        "speakers": [15], 
+        "title": " Partager des lectures pour penser l’action : usage des réseaux sociaux ", 
+        "content": "En tant qu’inspecteur général, je mobilise des ressources issues de la recherche ou de retours de pratique pour nourrir une veille partagée, enrichir le dialogue pédagogique avec les équipes et encourager une approche réflexive du métier d’enseignant. Ce partage, résolument tourné vers l’action, vise à ouvrir des perspectives, interroger les habitudes professionnelles et renforcer les liens entre terrain, recherche et formation. Dans cette dynamique, les réseaux sociaux peuvent constituer un espace pertinent d’échange et de réflexion, propice à penser collectivement les pratiques d’enseignement en physique-chimie. Il ne s’agit pas d’édicter des prescriptions, mais de proposer des pistes, des regards croisés et un temps pour la réflexion."
+    },
+
+
+    {
+        "id": 10,
+        "session": 15, 
+        "speakers": [18], 
+        "title": "Quand le chat de Schrödinger devient un jeu de révisions", 
+        "content": "Et si l'expérience de pensée la plus célèbre de la physique devenait un jeu pédagogique ? C'est le pari du 'Jeu du chat de Schrödinger', activité ludique que je propose à mes lycéens à la fin de chaque chapitre. En préparant leurs propres questions, puis en jouant en petits groupes avec dés et jokers, les élèves révisent dans une ambiance coopérative et motivante. Le plaisir de jouer s'allie à la rigueur scientifique : 90 % déclarent avoir pris du plaisir, 80 % se sentent plus confiants et 60 % estiment mieux comprendre les notions abordées"
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
+        "id": 11,
+        "session": 15, 
+        "speakers": [19], 
         "title": "", 
-        "summary": ""
+        "content": ""
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 12,
+        "session": 18, 
+        "speakers": [20], 
+        "title": "SoTL et réalité virtuelle pour mieux apprendre l’évolution", 
+        "content": "Cette communication propose une réflexion sur ma pratique enseignante de bioanthropologie au niveau collégial (17-20 ans), particulièrement sur la théorie de l’évolution. Les personnes étudiantes présentent souvent des fausses conceptions persistantes au sujet de l’évolution du vivant, un enjeu largement documenté dans les écrits scientifiques. Dans une démarche de développement professionnel en pédagogie, ancré dans le SoTL, j’ai choisi de repenser mes pratiques afin de concevoir et de mettre à l’essai un dispositif de réalité virtuelle intégré dans une séquence didactique qui cible les fausses conceptions. Mon projet de recherche-développement s’inscrit dans une logique de SoTL, où la réflexion sur l’enseignement devient un levier de transformation des pratiques et d’innovation pédagogique dans un domaine des sciences biologiques et humaines"
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 13,
+        "session": 18, 
+        "speakers": [21, 22, 23], 
+        "title": "Et si l’erreur devenait une force ? Le défi des ceintures de compétences à l’université", 
+        "content": "Dans une unité d’enseignement de chimie (UFR Sciences de l’UVSQ, Versailles, France) accueillant des étudiants de première année en situation d’échec, des ceintures de compétences, inspirées des travaux de Fernand Oury (1963), ont été mises en place dans le cadre d’un dispositif d’apprentissage différencié et inclusif (D.A.D.I.). Ce dispositif visait à soutenir la progression académique, l’intégration institutionnelle et l’engagement cognitif des étudiants. Toutefois, dans la lignée de ce que soulignait déjà Astolfi ces derniers entretenaient un rapport négatif à l’erreur, souvent perçue comme une faute plutôt que comme une ressource d’apprentissage. Fondée sur dix-sept entretiens semi-dirigés en petits groupes, cette étude exploratoire et qualitative met en évidence une évolution positive du rapport à l’erreur, notamment sur les plans émotionnel et cognitif, soulignant le potentiel formatif des évaluations par ceintures de compétences."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
+        "id": 14,
+        "session": 15, 
+        "speakers": [26], 
+        "title": "Concevoir avec les élèves une cours d’école végétalisée : de la pratique à la recherche", 
+        "content": "Ce projet de recherche porte sur l’implication des élèves dans la phase de conception des nouvelles cours d’école transformées/rénovées/végétalisées. Je m’intéresse aux effets de l’expérience démocratique sur les savoirs, entre autres scientifiques,  savoir-être et savoir-faire dans le cadre d’un projet d’établissement scolaire de nature architecturale et environnementale. Ce projet prend ses origines à la fois dans mon expérience de professeur des écoles qui a travaillé avec ses élèves à la conception d’une cours d’école végétalisée et également, dans mon activité d’apprenti-chercheur, alors que je menais une ethnographie du conseil coopératif de l’école dans laquelle j’enseignais, dans le cadre d’un master recherche en éducation et formation."
+    },
+
+
+    {
+        "id": 15,
+        "session": 15, 
+        "speakers": [29], 
         "title": "", 
-        "summary": ""
+        "content": ""
+    },
+
+    
+    {
+        "id": 16,
+        "session": 7, 
+        "speakers": [30, 31], 
+        "title": "La publication des étudiant.es comme levier d’apprentissage en formation par la recherche", 
+        "content": "Cette communication propose un retour d’expérience sur une stratégie pédagogique développée depuis dix ans au sein du DER Chimie de l’ENS Paris-Saclay, visant à renforcer le lien entre formation et recherche. Fondée sur des activités de formation par la recherche, elle s’appuie sur l’idée que la rédaction et la diffusion des résultats constituent aussi des moyens d’apprentissage. À titre d’illustration, nous présenterons dans un premier temps une unité d'enseignement expérimental menée en L3 auprès de 35 à 40 étudiant·es. Les étudiant·es y sont progressivement initié·es à la recherche bibliographique, à la méthodologie scientifique et à la rédaction collective d’articles. Les analyses montrent que ce dispositif favorise la démarche d’investigation et renforce la motivation, comparativement à des travaux pratiques plus traditionnels."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 17,
+        "session": 7, 
+        "speakers": [33], 
+        "title": "Impacts d’un dispositif de classe inversée sur l’engagement en Licence", 
+        "content": "L’engagement des personnes étudiantes constitue un facteur central pour favoriser un apprentissage en profondeur. Afin d’optimiser l’engagement de nos étudiants universitaires en cours de biologie, un dispositif de classe inversée a été déployé : les exposés magistraux ont été remplacés par un apprentissage autonome (distanciel asynchrone) et les travaux dirigés ont été repensés pour encourager le travail collaboratif. Le niveau d’engagement auto-rapporté d’une cohorte ayant suivi le dispositif de classe inversée a été recueilli et comparé à deux cohortes contrôles (cursus sélectif et non sélectif). Les données indiquent que le dispositif induit des niveaux d’engagement comparables à ceux observés dans le cursus sélectif, avec un renforcement global de l’engagement émotionnel et cognitif, particulièrement marqué en situation de cours, où les quatre dimensions progressent. En travaux dirigés, l’effet positif se limite toutefois à l’engagement émotionnel."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 18,
+        "session": 7, 
+        "speakers": [34], 
+        "title": "Le théâtre-forum : levier de la collaboration dans l’enseignement supérieur", 
+        "content": "Face à la diversité croissante des profils étudiant·e·s, la collaboration entre personnes enseignant·e·s universitaires (PE) s’avère cruciale pour favoriser des pratiques inclusives. Cette étude évalue l’impact d’un dispositif de formation par le théâtre-forum (TF) sur la perception, par les PE, de leur aptitude à collaborer et de leur vécu d’un environnement inclusif. Menée auprès de 16 PE, l’enquête combine questionnaires et auto-enregistrements. Les résultats révèlent que la co-construction d’un TF, par le biais d’exercices corporels et interactifs, favorise l’écoute active et l’ouverture à l’altérité. Ces dynamiques collaboratives, stimulées par le TF, pourraient enrichir la formation des PE à l’éducation inclusive, offrant des pistes pour repenser leur préparation aux enjeux de diversité en contexte universitaire."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 19,
+        "session": 18, 
+        "speakers": [35], 
+        "title": "Des mini-jeux pour dynamiser les travaux dirigés de chimie à l’Université", 
+        "content": "Dans l’enseignement supérieur, les approches ludiques sont relativement rares. En première année, où l’accent est mis sur les notions fondamentales, l’intégration d’éléments de gamification dans certaines activités d’entraînement pourrait pourtant stimuler la participation et la réussite des étudiants. Une expérimentation a été menée plusieurs années consécutives en 1ère année de Chimie-Biologie, auprès d’un groupe d’environ 30 étudiants parmi une cohorte de 200, où certaines activités de Travaux Dirigés ont été remplacées par des mini-jeux pédagogiques centrés sur les points clés du cours. Ces jeux, « fait maison » et sans moyens supplémentaires, sont facilement reproductibles voir transposables dans d’autres disciplines. Les premières analyses des questionnaires proposés en fin de semestre montrent des résultats encourageants, notamment concernant l’engagement affectif des étudiants."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
+        "id": 20,
+        "session": 18, 
+        "speakers": [36], 
         "title": "", 
-        "summary": ""
+        "content": ""
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 21,
+        "session": 18, 
+        "speakers": [22, 21, 23], 
+        "title": "Ni seul·e, ni prof-dépendant·e : réussir à l’université avec et par les autre", 
+        "content": "Face au taux d’échec élevé en première année universitaire, l’UFR Sciences de l’UVSQ (Versailles, France) a instauré un semestre de remédiation destiné aux étudiant·es en difficulté. Ce dispositif d’Apprentissage Différencié et Inclusif (D.A.D.I.; Gérard, Girard et al., 2024) en chimie et en physique favorise le travail entre pairs et un accompagnement individualisé par les enseignant·es. Une étude qualitative, fondée sur 77 entretiens menés auprès de deux promotions, met en évidence que le travail en petits groupes renforce l’entraide, la motivation et l’engagement cognitif. Ces dynamiques relationnelles, entre pairs et avec les enseignant·es, favorisent l’intégration universitaire et semblent contribuer à l’amélioration des performances académiques, confirmant le rôle central des interactions sociales dans la réussite à l’université."
+    },
+
+
+    {
+        "id": 22,
+        "session": 6, 
+        "speakers": [31], 
+        "title": "Une exposition scientifique pour promouvoir le dialogue interdisciplinaire entre étudiant·es de licence et master en chimie et design", 
+        "content": "Les collaborations interdisciplinaires sont essentielles pour relever les défis scientifiques et pédagogiques. Dans cette optique, un projet de deux ans a réuni cinq étudiant·es de licence en chimie (L3) et douze étudiant·es de master en design d’illustration scientifique (M2), aboutissant à l’exposition « Luminescience », destinée au grand public et illustrant les processus de luminescence. Encadré par deux enseignant·es en chimie et un en design, le projet mobilise affiches, vidéos, dioramas et supports interactifs. Le déroulement pédagogique a été documenté via un podcast, et l’exposition captée et mise en ligne ; tous les supports sont accessibles et téléchargeables. L’évaluation révèle des gains significatifs en compétences interdisciplinaires et une motivation très élevée, démontrant l’apport de la coopération interdisciplinaire entre étudiant.es via une approche par projet."
+    },
+
+
+    {
+        "id": 23,
+        "session": 6, 
+        "speakers": [31], 
+        "title": "Favoriser le lien Enseignement-Recherche : exemple d'un département d'enseignement et recherche en chimie", 
+        "content": "Depuis 2020, le Département d’Enseignement et Recherche (DER) en chimie illustre le lien formation-recherche grâce à l’organisation du département, la répartition spatiale des équipes et l’implication des personnels (enseignant·es, chercheur·ses, technicien·nes). Les activités pédagogiques intègrent la recherche et favorisent l’apprentissage par projet, du L3 au M1, selon le modèle de Jenkins. Les activités de dissémination comprennent la rédaction d’articles pour enseignant·es sur les thématiques du laboratoire et des présentations orales lors de conférences en chimie ou pédagogie.  Cette approche montre comment un département peut renforcer le lien recherche-enseignement, en formant les étudiant·es par la recherche de manière originale et documentée."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 24,
+        "session": 7, 
+        "speakers": [37], 
+        "title": "Plonger les étudiants dans une fiction pour leur enseigner de la physique", 
+        "content": "En réaction avec les TP de physique très guidés, des enseignements plus centrés sur la démarche scientifique et la créativité scientifique des étudiants ont été développés. L’effet de l’un de ces enseignements, qui utilise une fiction dans laquelle sont plongés les étudiants, a été étudié sur leur engagement affectif, cognitif et comportemental. Les résultats montrent un effet positif sur la première de ces dimensions, sans que les autres dimensions de l’engagement ne soient pénalisées. Aucun effet de genre ou de culture ludique n’a été observé."
     },
 
     {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
-    },
-
-    {
-        "session": "",  
-        "name": "",
-        "affiliation": "",
-        "title": "", 
-        "summary": ""
+        "id": 25,
+        "session": 10, 
+        "speakers": [39], 
+        "title": "Analyse cognitive des émotions en soutien du sentiment d’efficacité des étudiants", 
+        "content": "La transition du lycée vers l’enseignement supérieur étant souvent délicate, nous avons conçu des ateliers d’analyse cognitive des émotions pour accompagner les étudiants de Bachelor Universitaire de Technologie (BUT) en Génie Mécanique et Productique (GMP) (n = 43). L’étude évalue l’évolution du sentiment d’efficacité personnelle (SEP) à l’aide du General Self-Efficacy Scale et des stratégies de régulation émotionnelle à partir du Questionnaire de Régulation des Émotions. Les analyses comparatives pré/post intervention montrent une progression significative (+ 18 %, p < .001) de la réévaluation cognitive, au détriment de la suppression émotive. Le SEP s’accroît également (+ 11 %, p < .001), soulignant l’impact positif de ce dispositif sur les compétences psychosociales étudiantes."
     }
-
-
 
 ]

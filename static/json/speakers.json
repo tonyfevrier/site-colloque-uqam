@@ -1,103 +1,97 @@
 [
     {
         "id": 1, 
-        "surname": "prénom", 
-        "name": "le nom du speaker", 
-        "affiliation": "université de MontCul troisième tiroir à gauche",
-        "mail": "Au pays de Candy"
+        "surname": "Angie", 
+        "name": "Morin-Poirier", 
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire des Hautes-Rivières, Saint-Jean-sur-Richelieu, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "angie.morin-poirier@cssdhr.gouv.qc.ca"
     },
 
     {
         "id": 2,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Mélanie",  
+        "name": "Létourneau",
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire des Hautes-Rivières, Saint-Jean-sur-Richelieu, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "melanie.letourneau@cssdhr.gouv.qc.ca"
     },
 
       {
         "id": 3,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Fanny",  
+        "name": "Derly-Teton",
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire des Hautes-Rivières, Saint-Jean-sur-Richelieu, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "fanny.derly-teton@cssdhr.gouv.qc.ca"
     },
 
       {
         "id": 4,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
-    },
-
-      {
-        "id": ,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Maude",  
+        "name": "Daoust",
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire des Grandes Seigneuries, La Prairie, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "maude.daoust@cssdgs.gouv.qc.ca"
     },
 
       {
         "id": 5,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Martine",  
+        "name": "Gauvin",
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire Marie-Victorin, Montréal, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "martine.gauvin@cssmv.gouv.qc.ca"
     },
 
-    {
+      {
         "id": 6,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Leïla",  
+        "name": "Kasmi",
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire de la Pointe-de-l'Île, Montréal, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "leila-kasmi@csspi.gouv.qc.ca"
     },
+
+    
 
     {
         "id": 7,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Djamil",  
+        "name": " Benkahoul",
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire de Laval, Laval, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "dbkahoul@csslavl.gouv.qc.ca"
     },
 
     {
         "id": 8,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Christian",  
+        "name": "Simard",
+        "affiliation": "Personne enseignante au Secondaire, Centre de services scolaire du Chemin-du-Roy, Trois-Rivières, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "christian.simard@csscdr.gouv.qc.ca"
     },
 
     {
         "id": 9,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Nadine",  
+        "name": "Béland",
+        "affiliation": "Personne enseignante au Secondaire, Collège Bourget, Rigaud, Québec & Membre du Partenariat pour le développement et la réussite de la formation scientifique au secondaire",
+        "mail": "nadine.beland@cbourget.ca"
     },
 
     {
         "id": 10,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Paola",  
+        "name": "Costa Cornejo",
+        "affiliation": "Ingénieure de recherche pédagogique, Sorbonne Université CAPSULE, Paris, France",
+        "mail": "paola.costa.cornejo@sorbonne-universite.fr"
     },
 
     {
         "id": 11,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Clara",  
+        "name": "Joffo",
+        "affiliation": "Ingénieure de recherche pédagogique, Sorbonne Université CAPSULE, Paris, France",
+        "mail": "clara.joffo@sorbonne-universite.fr"
     },
 
     {
         "id": 12,
-        "surname": "",  
+        "surname": "Mostafa",  
         "name": "",
         "affiliation": "",
         "mail": ""
@@ -105,7 +99,7 @@
 
     {
         "id": 13,
-        "surname": "",  
+        "surname": "Guillaume",  
         "name": "",
         "affiliation": "",
         "mail": ""
@@ -113,18 +107,18 @@
 
     {
         "id": 14,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Sébastien",  
+        "name": "Lallé",
+        "affiliation": "Professeur associé, Sorbonne Université, CNRS, LIP6,Paris, France",
+        "mail": "sebastien.lalle@sorbonne-universite.fr"
     },
 
     {
         "id": 15,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Frédéric",  
+        "name": "Restagno",
+        "affiliation": "Inspecteur général de l’éducation nationale, du sport et de la recherche, Ministère de l'éducation nationale, France ",
+        "mail": "frederic.restagno@igesr.gouv.fr"
     },
 
     {
@@ -145,49 +139,164 @@
 
     {
         "id": 18,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Aurore",  
+        "name": "Biondollilo",
+        "affiliation": "personne enseignante agrégée en chimie, Lycée Alain du Vésinet, Saint-Germain-en-Laye, France",
+        "mail": "Aurore.Biondollilo@ac-versailles.fr"
     },
 
     {
         "id": 19,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Raphaël",  
+        "name": "Blareau ",
+        "affiliation": "professeur agrégé en chimie, Classe préparatoire 2ème année, Filière Physique Chimie, Lycée Pierre de Fermat, Toulouse, France",
+        "mail": "raphael.blareau@gmail.com"
     },
 
 
     {
         "id": 20,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Edith",  
+        "name": "Potvin",
+        "affiliation": "personne doctorante en sciences de l'éducation et enseignante au Cégep en anthropologie, Université du Québec à Montréal, Québec",
+        "mail": "potvin_rosselet.edith@uqam.ca"
     },
 
     {
         "id": 21,
-        "surname": "",  
-        "name": "",
-        "affiliation": "",
-        "mail": ""
+        "surname": "Olivier",  
+        "name": "Colin",
+        "affiliation": "professeur agrégé en chimie, Classe préparatoire, Université de Versailles-Saint-Quentin-en-Yvelines, Versailles, France ",
+        "mail": "olivier.colin@uvsq.fr"
     },
 
     {
         "id": 22,
-        "surname": "",  
-        "name": "",
+        "surname": "Armelle",  
+        "name": "Girard",
+        "affiliation": "personne enseignante-chercheuse (MCU) en Physique, ONERA-CNRS, Laboratoire d’Etude des Microstructures (LEM), Châtillon, France & UFR Sciences, Université Paris-Saclay, Versailles, France & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "armelle.girard@uvsq.fr"
+
+
+    },
+
+    {
+        "id": 23,
+        "surname": "Isabelle",  
+        "name": "Gérard",
+        "affiliation": "personne enseignante-chercheuse (MCU) en Chimie, Études sur les Sciences et les Techniques, Université Paris-Saclay, Orsay, France & UFR Sciences, Université de Versailles St Quentin-en-Yvelines, Versailles, France & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "isabelle.gerard@uvsq.fr"
+    },
+
+    {
+        "id": 25,
+        "surname": "Julien",  
+        "name": "Seznec",
+        "affiliation": " & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "julien.seznec@gmail.com"
+    },
+
+    {
+        "id": 26,
+        "surname": "Erwan",  
+        "name": " Lelièvre",
+        "affiliation": "Personne enseignante au Secondaire et personne étudiante au Doctorat, Université de Bretagne Occidentale, Brest, France ",
+        "mail": "erwan.lelievre@univ-brest.fr"
+    },
+
+    {
+        "id": 29,
+        "surname": "Marine",  
+        "name": "Euvrard",
         "affiliation": "",
         "mail": ""
     },
 
     {
-        "id": 23,
+        "id": 30,
+        "surname": "Keitaro",  
+        "name": "Nakatani",
+        "affiliation": "personne enseignante-chercheuse (PU) en Chimie, École Normale Supérieure Paris-Saclay, Plateau de Saclay, France",
+        "mail": "keitaro.nakatani@ens-paris-saclay.fr"
+    },
+    
+    {
+        "id": 31,
+        "surname": "Jonathan",  
+        "name": "Piard",
+        "affiliation": "professeur agrégé en chimie, École Normale Supérieure Paris-Saclay, Plateau de Saclay, France & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak ",
+        "mail": "jonathan.piard@ens-paris-saclay.fr"
+    },
+
+    {
+        "id": 32,
         "surname": "",  
         "name": "",
+        "affiliation": "",
+        "mail": ""
+    },
+    
+    {
+        "id": 33,
+        "surname": "François",  
+        "name": "Agnès",
+        "affiliation": "personne enseignante-chercheuse (MCU) en Biologie, UFR Sciences, Université Paris-Saclay, Orsay, France & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "francois.agnes@cnrs.fr"
+    },
+    
+    {
+        "id": 34,
+        "surname": "Cécile",  
+        "name": "Bouton",
+        "affiliation": "directrice de recherche CNRS en Biologie, Université Paris-Saclay, Orsay, France & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak ",
+        "mail": "cecile.bouton@cnrs.fr"
+    },
+
+    {
+        "id": 35,
+        "surname": "Caroline",  
+        "name": "Cannizzo",
+        "affiliation": "personne enseignante-chercheuse (MCU) en Chimie, Université Paris-Saclay, Evry, France & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "caroline.cannizzo@univ-evry.fr"
+    },
+    
+    {
+        "id": 36,
+        "surname": "Fabienne",  
+        "name": "Bernard",
+        "affiliation": "professeur agrégé en ingénierie, Institut d'Optique graduate school, Université Paris-Saclay, Palaiseau, France & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "fabienne.bernard@institutoptique.fr"
+    },
+
+    {
+        "id": 37,
+        "surname": "Frédéric",  
+        "name": "Bouquet",
+        "affiliation": "personne enseignante-chercheuse (MCU) en Physique, Université Paris-Saclay & Coordinateur de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "frederic.bouquet@universite-paris-saclay.fr"
+    },
+
+    {
+        "id": 38,
+        "surname": "Maëlle",  
+        "name": "Nodet",
+        "affiliation": "personne enseignante-chercheuse (MCU) en Mathématiques, UFR Sciences,  Université de Versailles St Quentin-en-Yvelines, Versailles, France  & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "maelle.nodet@uvsq.fr"
+    },
+
+    {
+        "id": 39,
+        "surname": "Emmanuelle",  
+        "name": "Declercq",
+        "affiliation": "personne enseignante-chercheuse (MCU) en Mathématiques, IUT d'Evry, Université d'Evry, Evry, France  & Membre de la Chaire de recherche-action sur l'innovation pédagogique de l'Université Paris-Saclay et de l'Institut Villebon-Georges Charpak",
+        "mail": "emmanuelle.declercq@univ-evry.fr"
+    },
+
+
+    {
+        "id": 40,
+        "surname": "Joël",  
+        "name": "Cohen",
         "affiliation": "",
         "mail": ""
     }

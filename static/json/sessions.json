@@ -88,7 +88,7 @@
     },
 
     {
-        "id": 11,
+        "id": 12,
         "title": "Café", 
         "date": "Samedi 15 novembre", 
         "time_interval": "Dès 10:15", 
@@ -96,7 +96,7 @@
     },
 
     {
-        "id": 12,
+        "id": 13,
         "title": "Mot du Comité Organisateur", 
         "date": "Samedi 15 novembre", 
         "time_interval": "10:25 - 10:35", 
@@ -104,7 +104,7 @@
     },
 
     {
-        "id": 13,
+        "id": 14,
         "title": "Table ronde" , 
         "date": "Samedi 15 novembre", 
         "time_interval": "10:40 - 11:40" , 
@@ -112,7 +112,7 @@
     },
  
     {
-        "id": 14,
+        "id": 15,
         "title": "'Parole aux enseignant·es' (4) - Présentations de travaux de recherche" , 
         "date": "Samedi 15 novembre", 
         "time_interval": "11:45 - 12:45" , 
@@ -120,7 +120,7 @@
     },
 
     {
-        "id": 15,
+        "id": 16,
         "title": "Pause déjeuner - Réseautage / Visite possible du Campus de l’Université Paris-Saclay" , 
         "date": "Samedi 15 novembre", 
         "time_interval": "12:45 - 13:45" , 
@@ -128,7 +128,7 @@
     },
 
     {
-        "id": 16,
+        "id": 17,
         "title": "Conférence thématique" , 
         "date": "Samedi 15 novembre", 
         "time_interval": "13:45 - 14:25" , 
@@ -137,7 +137,7 @@
 
 
     {
-        "id": 17,
+        "id": 18,
         "title": "'Parole aux enseignant·es' (5) - Présentations de travaux de recherche" , 
         "date": "Samedi 15 novembre", 
         "time_interval": "14:30 - 15:30" , 
@@ -145,7 +145,7 @@
     },
     
     {
-        "id": 18,
+        "id": 19,
         "title": "Synthèse et Discours de clôture de l’évènement" , 
         "date": "Samedi 15 novembre", 
         "time_interval": "15:35 - 16:00" , 
