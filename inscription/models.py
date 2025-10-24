@@ -36,7 +36,7 @@ class Summary(models.Model):
     id = models.IntegerField(primary_key=True)
     session = models.ForeignKey(Session, on_delete=models.CASCADE)
     speakers = models.ManyToManyField(Speaker, related_name='summaries')
-    title = models.CharField(default='')
+    title = models.CharField(max_length=400, default='')
     content = models.TextField(default="", blank=True)
 
 
