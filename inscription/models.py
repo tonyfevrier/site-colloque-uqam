@@ -23,13 +23,13 @@ class Session(models.Model):
     date = models.CharField(max_length=100, default='')
     time_interval = models.CharField(max_length=50, default='')
     descriptif = models.TextField(default="", blank=True)
-    
+
 
 class Speaker(models.Model):
     id = models.IntegerField(primary_key=True)
     name = models.TextField(default='')  
     surname = models.TextField(default='')
-    affiliation = models.CharField(max_length=100, default='')
+    affiliation = models.TextField(default='')
     mail = models.TextField(max_length=50, default='') 
 
 class Summary(models.Model):
