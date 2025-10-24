@@ -216,7 +216,7 @@ h2{
 }
 
 dialog {
-    width: 65%;
+    width: 917px;
     margin: auto;
     color:  orangered;
 }
@@ -310,6 +310,10 @@ dialog button{
     .img-side-inscription{
         display: none;
     }
+
+    dialog {
+        width:100%;
+    }
 }
 
 @media screen and (max-width: 816px) { 
@@ -338,4 +342,5 @@ dialog button{
         font-size: small;
         padding: 12px;
     }
+
 }
