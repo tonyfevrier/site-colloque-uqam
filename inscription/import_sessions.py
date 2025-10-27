@@ -44,8 +44,11 @@ def import_summaries_from_json(json_file_path):
 
         speaker_ids = summary_data.get('speakers', [])  
         if speaker_ids:
-            speakers = Speaker.objects.filter(id__in=speaker_ids)
-            summary.speakers.set(speakers)  # Assigner la liste
+            speakers = []
+            for id in speaker_ids:
+                speakers.append(Speaker.objects.get(id=id))
+            #speakers = Speaker.objects.filter(id__in=speaker_ids)
+            summary.speakers.set(speakers)
     
     print(f"Import réussi : {len(summaries_data)}")
 
