@@ -74,6 +74,14 @@
     },
 
     {
+        "id": 10,
+        "surname": "Sébastien",  
+        "name": "Lallé",
+        "affiliation": "Professeur associé, Sorbonne Université, CNRS, LIP6, Paris, France",
+        "mail": "sebastien.lalle@sorbonne-universite.fr"
+    },
+    
+    {
         "id": 11,
         "surname": "Paola",  
         "name": "Costa Cornejo",
@@ -105,13 +113,7 @@
         "mail": ""
     },
 
-    {
-        "id": 10,
-        "surname": "Sébastien",  
-        "name": "Lallé",
-        "affiliation": "Professeur associé, Sorbonne Université, CNRS, LIP6, Paris, France",
-        "mail": "sebastien.lalle@sorbonne-universite.fr"
-    },
+    
 
     {
         "id": 15,
