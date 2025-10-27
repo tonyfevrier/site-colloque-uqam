@@ -17,9 +17,14 @@
 {% endblock%}
    
 {% block main %}
-        <dialog>
+        <!--<dialog>
             <h4 class="alert-change">ATTENTION IMPORTANT - CHANGEMENT DE LIEU</h4>
             <p>L’événement ne se déroulera plus sur le site Henri Moissan, mais au niveau du Bâtiment LUMEN, situé à quelques mètres seulement. Un parking sera mis à votre disposition.</p>
+            <button>Fermer</button>
+        </dialog>-->
+        <dialog>
+            <h4 class="alert-change">Information importante</h4>
+            <p>Nous sommes au regret de vous informer que les inscriptions sont closes.</p>
             <button>Fermer</button>
         </dialog>
         <form action="{% url 'register'%}" method="post">
