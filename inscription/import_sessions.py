@@ -69,6 +69,8 @@ def import_speakers_from_json(json_file_path):
     print(f"Import réussi : {len(speakers_data)}")
 
 if __name__ == '__main__':
+    Session.objects.all().delete()
+    Speaker.objects.all().delete()
     import_sessions_from_json('static/json/sessions.json') 
     import_speakers_from_json('static/json/speakers.json') 
     import_summaries_from_json('static/json/summaries.json') 
